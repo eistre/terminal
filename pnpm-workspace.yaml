@@ -56,7 +56,7 @@ catalog:
   '@sindresorhus/slugify': ^3.0.1
   '@tiptap/y-tiptap': ^3.0.12
   '@tsconfig/node-ts': ^23.6.4
-  '@tsconfig/node24': ^24.0.5
+  '@tsconfig/node26': ^26.0.0
   '@types/lodash-es': ^4.17.12
   '@types/node': ^24.19.2
   '@types/nodemailer': ^8.0.2
